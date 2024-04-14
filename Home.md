@@ -1,2 +1,2 @@
 Branch Names:
-- {{username}}/feature-name
+- {{username}}/{{feature-name}}
